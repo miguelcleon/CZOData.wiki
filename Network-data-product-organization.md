@@ -11,5 +11,3 @@ In some cases CZO and site (location definition) maybe a column in which case th
 Include 1 metadata file, should contain details about variables, methods and sites 
 
 There could be one file or multiple files (per site or per CZO) but they must all have the same identical headers.
-
-CZO Data protocols and standards wiki https://github.com/miguelcleon/CZOData/wiki 

@@ -1,4 +1,4 @@
-## ### Python Development
+## Python Development
 **Pandas DataFrame:**  used to manipulate timeseries and excel/database like tables.  
 [Python Pandas Official Site](https://pandas.pydata.org/pandas-docs/stable/)
 
